@@ -1,6 +1,34 @@
 {
+    "finite_water.cfg": {
+        "hash": "2420c99f50c7c42efd648fca0aefd693b58aaea11c2b93b2546d06854a07983f",
+        "size": 427
+    },
+    "fogger.cfg": {
+        "hash": "0f169dcd9580d0a590dd4e11576bbc7428da84970cec634c65fc619dd2858991",
+        "size": 5349
+    },
+    "lonelybiome.cfg": {
+        "hash": "fafcfefcd27f5a98e6df7267abed49c0f7c998cb3c61b5ea2a58d0824ddb98cb",
+        "size": 865
+    },
     "CustomMainMenu/mainmenu.json": {
-        "hash": "39bad2a3d05c8a353ae579c26ca98ba54a68908ef8e4cf9fa83eb2f7621275cc",
-        "size": 3134
+        "hash": "1d9b3fe97214946be9d7dce30b0c66cbd2adf499c6655adcfcc712f63ea6ac4c",
+        "size": 3453
+    },
+    "mclib/config.json": {
+        "hash": "6fc9ed188cea93b89dabf7a59048e446596c6fbed2667c183c2207bf771f08a4",
+        "size": 970
+    },
+    "mclib/keybinds.json": {
+        "hash": "8f2380d114cfbbfb0987cbfa2c41c41fa756f1af7e66feb9e4d91aeec8353c9b",
+        "size": 1254
+    },
+    "mclib/op_access.json": {
+        "hash": "3da5ebdbcf696a46b0050348008a9852207a09f10a6931710f77f9bb5b3e6f1f",
+        "size": 51
+    },
+    "worldedit/worldedit.properties": {
+        "hash": "444b1534f27caf9ec37fb84081080de948dcd4ef883cfb7920822f9279978a6f",
+        "size": 1056
     }
 }
