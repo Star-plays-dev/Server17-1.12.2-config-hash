@@ -12,15 +12,51 @@
         "size": 865
     },
     "CustomMainMenu/mainmenu.json": {
-        "hash": "1d9b3fe97214946be9d7dce30b0c66cbd2adf499c6655adcfcc712f63ea6ac4c",
-        "size": 3453
+        "hash": "97376d7e7668d98985720e781b597dda8d45c5c06e3a4a9a661dfc340f404ed9",
+        "size": 3090
+    },
+    "fancymenu/menu_identifiers.db": {
+        "hash": "003a1c89846741e0eb9475089d4ed653896fd08e0b994667fae452b4ad894a72",
+        "size": 10497
+    },
+    "fancymenu/user_variables.db": {
+        "hash": "d2d55a621e0ca0765db2ffc20084e053b090e9076516e83b88a65b57a6d33557",
+        "size": 40
+    },
+    "fancymenu/locals/de_de.local": {
+        "hash": "13485f1d678322a328e798c34f1ff9f7f9c690464d1050e2e7c1ea02b0f49b61",
+        "size": 27376
+    },
+    "fancymenu/locals/en_us.local": {
+        "hash": "b0d171d4b61ec85b02e1f1e30a1cdc299ce5f5236dbad01689606923d99ca4cb",
+        "size": 113824
+    },
+    "fancymenu/locals/pl_pl.local": {
+        "hash": "66d4e9b270d4d92bffd85b13255def475d3ff6c865965deaa700be2ed1b08bc0",
+        "size": 13858
+    },
+    "fancymenu/locals/pt_br.local": {
+        "hash": "0b19fc1d8bd8c86435eb39886116aceb3b4554fa749561fc87be2df0157a134c",
+        "size": 14283
+    },
+    "fancymenu/locals/ru_ru.local": {
+        "hash": "2120cd2e1de7d8ec9ee8d18f24db70645e92042ba55ffbbc68403ecdc8a50fce",
+        "size": 155574
+    },
+    "fancymenu/locals/uk_ua.local": {
+        "hash": "c9a592ff8445f3d8d6a87a59df27e72a67b71afcf0fc03dad27a5ded2f94a780",
+        "size": 147984
+    },
+    "fancymenu/locals/zh_cn.local": {
+        "hash": "50cf30919fd2c7b11f6ce246425d657e3b93dfb919a0b6fe4730dc5d9fee0d2a",
+        "size": 52106
     },
     "mclib/config.json": {
         "hash": "6fc9ed188cea93b89dabf7a59048e446596c6fbed2667c183c2207bf771f08a4",
         "size": 970
     },
     "mclib/keybinds.json": {
-        "hash": "8f2380d114cfbbfb0987cbfa2c41c41fa756f1af7e66feb9e4d91aeec8353c9b",
+        "hash": "88ad401a2ca2837116016f70efdd71b43c949c257ac883082019496634fdd5ae",
         "size": 1254
     },
     "mclib/op_access.json": {
@@ -28,7 +64,7 @@
         "size": 51
     },
     "worldedit/worldedit.properties": {
-        "hash": "444b1534f27caf9ec37fb84081080de948dcd4ef883cfb7920822f9279978a6f",
+        "hash": "44e56c9eb84d276e5519e4fcbc8457396945b6b7bc2f7fa1cbfb6b1a2cd702b3",
         "size": 1056
     }
 }
