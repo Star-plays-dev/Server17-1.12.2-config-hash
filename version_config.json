@@ -1,7 +1,7 @@
 {
-    "finite_water.cfg": {
-        "hash": "2420c99f50c7c42efd648fca0aefd693b58aaea11c2b93b2546d06854a07983f",
-        "size": 427
+    "CustomNpcs.cfg": {
+        "hash": "12fc583e3c5d789fb032d1a34bb963908f76f26c28406f072f124f8a30a00f9f",
+        "size": 1551
     },
     "fogger.cfg": {
         "hash": "0f169dcd9580d0a590dd4e11576bbc7428da84970cec634c65fc619dd2858991",
@@ -12,59 +12,35 @@
         "size": 865
     },
     "CustomMainMenu/mainmenu.json": {
-        "hash": "4d9c9b8eecc1f2e116c0e2fcc023770e88cb348c9aaa1ac5761beab6d31bccd9",
-        "size": 3451
+        "hash": "7fe4f1a8cb923c49ddef7d9d8ff161f78afd395c8e227360b5b94a61d2bcac39",
+        "size": 3107
     },
-    "fancymenu/menu_identifiers.db": {
-        "hash": "003a1c89846741e0eb9475089d4ed653896fd08e0b994667fae452b4ad894a72",
-        "size": 10497
+    "toughasnails/armor_temp_modifiers.json": {
+        "hash": "654377720adda18296c9fce91ed267ff5eb66a1b199c7d7534d58716eda44ae6",
+        "size": 413
     },
-    "fancymenu/user_variables.db": {
-        "hash": "d2d55a621e0ca0765db2ffc20084e053b090e9076516e83b88a65b57a6d33557",
-        "size": 40
+    "toughasnails/block_temperature.json": {
+        "hash": "783a3a44809f9da119b942d11459999335c9f372ad3da2eb0dc6fcabb761afe7",
+        "size": 611
     },
-    "fancymenu/locals/de_de.local": {
-        "hash": "13485f1d678322a328e798c34f1ff9f7f9c690464d1050e2e7c1ea02b0f49b61",
-        "size": 27376
+    "toughasnails/drink_stats.json": {
+        "hash": "8fa2d9d64ff2e5e44102eb17ce750ae7f4f3b6206755a9879173678a244ff44b",
+        "size": 154
     },
-    "fancymenu/locals/en_us.local": {
-        "hash": "b0d171d4b61ec85b02e1f1e30a1cdc299ce5f5236dbad01689606923d99ca4cb",
-        "size": 113824
+    "toughasnails/gameplay.cfg": {
+        "hash": "fa7089694916eb5de4a8b29998a588b14cb0629b336981b1ef4dc8738b06c3e6",
+        "size": 963
     },
-    "fancymenu/locals/pl_pl.local": {
-        "hash": "66d4e9b270d4d92bffd85b13255def475d3ff6c865965deaa700be2ed1b08bc0",
-        "size": 13858
+    "toughasnails/material_temperature.json": {
+        "hash": "1421d61f7d986399994b0c959c1e491a22459385ef53dfa531271037af245b78",
+        "size": 17
     },
-    "fancymenu/locals/pt_br.local": {
-        "hash": "0b19fc1d8bd8c86435eb39886116aceb3b4554fa749561fc87be2df0157a134c",
-        "size": 14283
-    },
-    "fancymenu/locals/ru_ru.local": {
-        "hash": "2120cd2e1de7d8ec9ee8d18f24db70645e92042ba55ffbbc68403ecdc8a50fce",
-        "size": 155574
-    },
-    "fancymenu/locals/uk_ua.local": {
-        "hash": "c9a592ff8445f3d8d6a87a59df27e72a67b71afcf0fc03dad27a5ded2f94a780",
-        "size": 147984
-    },
-    "fancymenu/locals/zh_cn.local": {
-        "hash": "50cf30919fd2c7b11f6ce246425d657e3b93dfb919a0b6fe4730dc5d9fee0d2a",
-        "size": 52106
-    },
-    "mclib/config.json": {
-        "hash": "6fc9ed188cea93b89dabf7a59048e446596c6fbed2667c183c2207bf771f08a4",
-        "size": 970
-    },
-    "mclib/keybinds.json": {
-        "hash": "88ad401a2ca2837116016f70efdd71b43c949c257ac883082019496634fdd5ae",
-        "size": 1254
-    },
-    "mclib/op_access.json": {
-        "hash": "3da5ebdbcf696a46b0050348008a9852207a09f10a6931710f77f9bb5b3e6f1f",
-        "size": 51
+    "toughasnails/temperature.cfg": {
+        "hash": "94782955bce46e7ee243592d71c7be4ce7195c2eae19aecd5a22db325b990a36",
+        "size": 3923
     },
     "worldedit/worldedit.properties": {
-        "hash": "44e56c9eb84d276e5519e4fcbc8457396945b6b7bc2f7fa1cbfb6b1a2cd702b3",
+        "hash": "e2f5dfd96dd28b61d329f430f1e4af27bb5858cc817bb0fb573e877f7fd4be59",
         "size": 1056
     }
 }
